@@ -1,27 +1,126 @@
-# 💫 About Me:
-👋 Hi! I'm Alongkrit Bose, an Electronics & Communication Engineering student who enjoys turning ideas into practical projects.<br>🔧 I'm particularly interested in IoT, embedded systems, electronics, microcontrollers, and hardware-software integration.<br>💻 I also enjoy exploring web development, programming, and software tools while building projects that combine hardware and software.<br>🚀 Currently, I'm learning, experimenting, and working on projects to improve my skills and create things that are actually useful.<br>🤝 I'm always open to collaborating on interesting projects and learning from others.<br>⚡ Fun fact: I usually start with a simple idea and somehow end up adding five more features to it. 😄
+# 👋 Hi, I'm Alongkrit Bose
 
+### Electronics & Communication Engineering Student | Developer | Tech Enthusiast
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/alongkrit_bose) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Alongkrit Bose ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:alongkritb@gmail.com) 
+I enjoy turning ideas into practical projects by combining hardware, software, and creative problem-solving.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Alongkrit &theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Alongkrit &theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Alongkrit &theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Alongkrit &theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Alongkrit &limit=5&theme=dark&combine_all_yearly_contributions=true)
+- 🔧 Interested in **IoT, Embedded Systems, Electronics & Microcontrollers**
+- 💻 Exploring **Web Development, Software Engineering & Application Development**
+- 🚀 Building projects that combine hardware and software
+- 🌱 Constantly learning, experimenting, and improving
+- 🤝 Open to collaborating on interesting projects
+- ⚡ Fun fact: I usually start with a simple idea and somehow end up adding five more features to it.
 
 ---
-[![](https://komarev.com/ghpvc/?username=Alongkrit &icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Alongkrit">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://instagram.com/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 💻 Tech Stack
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css"/>
+</p>
+
+### Frontend & Frameworks
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter,electron"/>
+</p>
+
+### Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,sqlite,mysql,postgres,mongodb,redis,supabase,firebase,prisma"/>
+</p>
+
+### Cloud & Deployment
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,vercel,netlify,render"/>
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,figma,canva,docker,wordpress"/>
+</p>
+
+---
+
+# 📊 GitHub Statistics
+
+### ⚡ Overall GitHub Stats
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Alongkrit&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Alongkrit&theme=tokyonight&hide_border=true" />
+</p>
+
+### 💻 Most Used Languages
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alongkrit&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
+</p>
+
+---
+
+# 🏆 GitHub Achievements
+
+<p align="center">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Alongkrit&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" />
+</p>
+
+---
+
+# 📈 Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Alongkrit&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+---
+
+# 🚀 Top Contributed Repositories
+
+<p align="center">
+  <img width="100%" src="https://github-contributor-stats.vercel.app/api?username=Alongkrit&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" />
+</p>
+
+---
+
+# ✍️ Random Developer Quote
+
+<p align="center">
+  <img width="100%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
+---
+
+# 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Alongkrit&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
+</p>
+
+---
+
+<p align="center">
+  ### ⭐ Thanks for visiting my profile!
+  **Let's build something interesting together.**
+</p>
